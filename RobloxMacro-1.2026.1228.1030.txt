@@ -1,0 +1,15 @@
+GXUCZkuxhK9UyUUTODayVkoXiv6Xrht6KDYkULi3MkXzi6nyNSSCYxTzHMlPAlWsSqKwvL7LK3Eikb8nHC+Nnw==
+Roblox Macro is now called Broken's Macro, with a new logo!
+
+NEW
+- W twice (Run): press W once and hold it to run. Let go to stop. Turn it on in the Features tab.
+- Change the time between the two W's. If you walk instead of run, make it a little longer.
+- Choose how fast Spam Left and Spam Q go, from 1 to 50 times a second.
+- Toggle in the Macros tab: press a key once to start spamming it, press it again to stop.
+- Change the green square on your screen in Settings: square, circle, heart, star or triangle, small or big.
+
+FIXED
+- Roblox no longer stays on top of your other windows, like Discord, after Anti-AFK.
+
+REMOVED
+- "Do all that" in the Macros tab.
