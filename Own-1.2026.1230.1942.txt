@@ -1,0 +1,3 @@
+ptxqZgNuYpvAIZXiSwa4KTqCpKeXUVmW05qeBSnWJERCE5r7tqvSkiQFuma4A+O+XIkIntuQzmDldRqbr6wm2A==
+- You can now choose the anti-AFK time, from 1 to 18 minutes (in Features).
+- The app now updates itself.
