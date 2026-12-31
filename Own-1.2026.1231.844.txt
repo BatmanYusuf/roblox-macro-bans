@@ -1,0 +1,6 @@
+vKaABHy60CSKYyDlgc967wtO6CElpwgtHH+wBJ/WG2Z9y7Va5CIdIKDmGXOL9ThVAECmrmSP6ZgY9fl7eHdAFw==
+- Every feature with its own key gets a colored square on your screen: bright is on, dark is off.
+- The main on/off key can also control Combat alert and Anti-AFK (Settings tab). Both start ticked.
+- Choose the ON and OFF color of each feature's square (Features tab).
+- Give each square its own shape and move it anywhere (Settings tab).
+- Click the X next to a feature's key to remove it.
