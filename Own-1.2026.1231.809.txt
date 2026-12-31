@@ -1,0 +1,5 @@
+o0Cel30rJDKP6FEJXEzhdRtaHC7RCawm0/ggyExu6hFT3/5GacBrVn/lqe/QuyW9WNUEDj6tmnkNGWny8rY66A==
+- Every feature can have its own on/off key (Features tab). Use the one on Spam Left to pause the auto clicker.
+- Choose what the main on/off key controls (Settings tab).
+- Combat alert: no more flickering screen while you can see your health bars.
+- New installs start without ready-made macros.
