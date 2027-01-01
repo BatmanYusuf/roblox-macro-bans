@@ -1,0 +1,7 @@
+SXVRny1gBsjVlHxev9ZQNm+pvaKbi4fKvfj0d8bhsGXiXAvC2wnPLj9695QdGNC/Eh1PkHHC2gj6lnI2gyT3Yg==
+- New: a key for each thing! Turn Fast click, Fast dash, Auto run, Attack warning and No AFK kick on or off while you play. Look in Settings. The X takes a key away.
+- New: each of those keys gets its own light on your screen. Bright is on, dark is off. Pick the colors and the shape, and move it where you want.
+- New: pick what your Everything on or off key stops, for example only Fast click. At first it stops everything, also Attack warning and No AFK kick.
+- New: pick how long you are away before No AFK kick helps, from 1 to 18 minutes.
+- Fixed: the screen does not flicker anymore when Attack warning is on.
+- All your settings stay the same, and you do not need a new key.
